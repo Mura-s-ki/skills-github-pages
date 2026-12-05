@@ -1,2 +1,4 @@
-title: Welcome-to-bluelock!
+---
+title: "BLUE-LOCK"
 date: 2026-12-05
+---
