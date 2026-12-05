@@ -1,3 +1,3 @@
 ---
-title: Welcome to blue lock!
+title: Blue-Lock!
 ---
