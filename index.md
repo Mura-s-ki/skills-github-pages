@@ -1,3 +1,3 @@
 ---
-title: BLUE_LOCK
+title: BLUE-LOCK
 ---
