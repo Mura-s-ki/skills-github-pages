@@ -1,3 +1,3 @@
 ---
-title: Blue-Lock!
+title: BLUE_LOCK
 ---
